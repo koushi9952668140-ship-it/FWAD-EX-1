@@ -40,6 +40,7 @@ Step 10:
 Open a browser and navigate to http://127.0.0.1:8000 (or the assigned port).
 
 PROGRAM:
+~~~
 <!DOCTYPE html>
 <html>
 <head>
@@ -95,7 +96,7 @@ PROGRAM:
 
 </body>
 </html>
-
+~~~
 OUTPUT:
 <img width="1920" height="1080" alt="Screenshot (62)" src="https://github.com/user-attachments/assets/65216fac-4cc1-4aaf-80ab-576c8bc9a690" />
 
