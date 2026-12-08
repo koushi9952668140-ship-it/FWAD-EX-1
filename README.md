@@ -98,7 +98,8 @@ PROGRAM:
 </html>
 ~~~
 OUTPUT:
-<img width="1920" height="1080" alt="Screenshot (62)" src="https://github.com/user-attachments/assets/65216fac-4cc1-4aaf-80ab-576c8bc9a690" />
+<img width="1676" height="841" alt="image" src="https://github.com/user-attachments/assets/04817a0e-e2af-4102-b98d-8e874499eb57" />
+
 
 RESULT:
 
